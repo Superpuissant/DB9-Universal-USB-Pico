@@ -54,7 +54,7 @@ Ultra-low latency (1000 Hz) USB HID adapter powered by the **Raspberry Pi Pico (
 ## 💻 Building from Source (Arduino IDE)
 1. Open **File > Preferences** in Arduino IDE and add the following URL to *Additional boards manager URLs*:
    ```text
-   https://github.com
+   `https://github.com/earlephilhower/arduino-pico/releases/download/global/package_rp2040_index.json`
    ```
 2. Open **Tools > Board > Boards Manager**, search for `rp2040`, and install **Raspberry Pi Pico/RP2040** by *Earle F. Philhower, III*.
 3. Open **Sketch > Include Library > Manage Libraries**, and install **Adafruit SSD1306** and **Adafruit GFX Library**.
